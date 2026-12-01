@@ -6,14 +6,13 @@
         "name": "default",
         "signingConfig": "default",
         "compatibleSdkVersion": "6.1.0(23)",
-        "targetSdkVersion": "26.0.0",
+        "targetSdkVersion": "26.0.1",
         "runtimeOS": "HarmonyOS",
         "buildOption": {
           "strictMode": {
             "caseSensitiveCheck": true,
             "useNormalizedOHMUrl": true
-          },
-          "nativeCompiler": "BiSheng"
+          }
         }
       }
     ],
